@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink School Shop 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎀 Pink School Shop 🎀</h1>
+    <p>Твоята любима училищна лавка 💗</p>
+</header>
+
+<nav>
+    <a href="#food">🍕 Храна</a>
+    <a href="#drinks">🥤 Напитки</a>
+    <a href="#sweets">🍩 Сладкиши</a>
+    <a href="#cart">🛍️ Количка</a>
+</nav>
+
+<main>
+    <h2 id="food">🍕 Вкусна храна</h2>
+    <section class="products">
+        <div class="product">
+            <div class="emoji">🥪</div>
+            <h3>Сандвич</h3>
+            <p>3.50 лв.</p>
+            <button onclick="addToCart('Сандвич', 3.50)">Добави 💗</button>
+        </div>
+
+        <div class="product">
+            <div class="emoji">🍕</div>
+            <h3>Пица</h3>
+            <p>4.00 лв.</p>
+            <button onclick="addToCart('Пица', 4)">Добави 💗</button>
+        </div>
+
+        <div class="product">
+            <div class="emoji">🌭</div>
+            <h3>Хот дог</h3>
+            <p>3.00 лв.</p>
+            <button onclick="addToCart('Хот дог', 3)">Добави 💗</button>
+        </div>
+    </section>
+
+    <h2 id="drinks">🥤 Напитки</h2>
+    <section class="products">
+        <div class="product">
+            <div class="emoji">🧃</div>
+            <h3>Сок</h3>
+            <p>2.00 лв.</p>
+            <button onclick="addToCart('Сок', 2)">Добави 💗</button>
+        </div>
+
+        <div class="product">
+            <div class="emoji">💧</div>
+            <h3>Вода</h3>
+            <p>1.00 лв.</p>
+            <button onclick="addToCart('Вода', 1)">Добави 💗</button>
+        </div>
+
+        <div class="product">
+            <div class="emoji">🥛</div>
+            <h3>Айрян</h3>
+            <p>1.80 лв.</p>
+            <button onclick="addToCart('Айрян', 1.80)">Добави 💗</button>
+        </div>
+    </section>
+
+    <h2 id="sweets">🍩 Сладки изкушения</h2>
+    <section class="products">
+        <div class="product">
+            <div class="emoji">🍩</div>
+            <h3>Поничка</h3>
+            <p>2.50 лв.</p>
+            <button onclick="addToCart('Поничка', 2.50)">Добави 💗</button>
+        </div>
+
+        <div class="product">
+            <div class="emoji">🍫</div>
+            <h3>Шоколад</h3>
+            <p>2.80 лв.</p>
+            <button onclick="addToCart('Шоколад', 2.80)">Добави 💗</button>
+        </div>
+
+        <div class="product">
+            <div class="emoji">🥐</div>
+            <h3>Кроасан</h3>
+            <p>2.20 лв.</p>
+            <button onclick="addToCart('Кроасан', 2.20)">Добави 💗</button>
+        </div>
+    </section>
+
+    <section id="cart" class="cart">
+        <h2>🛍️ Твоята количка</h2>
+        <div id="cartItems">Все още няма продукти 💕</div>
+        <h3>Общо: <span id="total">0.00</span> лв.</h3>
+        <button onclick="checkout()">Поръчай 💗</button>
+        <button onclick="clearCart()" class="clear">Изчисти количката</button>
+    </section>
+</main>
+
+<footer>
+    <p>🎀 Pink School Shop – с любов за учениците! 💗</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
