@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ панел | Лавката Розава Е</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>🌸 Розава Е</h2>
+    <p class="subtitle">АДМИНИСТРАЦИЯ</p>
+
+    <nav>
+        <a class="active" href="#" data-page="dashboard">📊 Табло</a>
+        <a href="#" data-page="products">📦 Продукти</a>
+        <a href="#" data-page="orders">🛒 Поръчки</a>
+        <a href="#" data-page="customers">👥 Клиенти</a>
+        <a href="#" data-page="finance">💰 Финанси</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+        <span>Администратор</span>
+        <small>Лавката Розава Е</small>
+    </div>
+</div>
+
+<main>
+    <header>
+        <div>
+            <h1 id="page-title">Табло</h1>
+            <p>Добре дошли в административния панел!</p>
+        </div>
+        <div class="profile">👤 Админ</div>
+    </header>
+
+    <section id="dashboard" class="page active-page">
+        <div class="stats">
+            <div class="stat">
+                <span>Общи продажби</span>
+                <h2 id="total-sales">0 лв.</h2>
+                <small>Всички поръчки</small>
+            </div>
+            <div class="stat">
+                <span>Поръчки</span>
+                <h2 id="total-orders">0</h2>
+                <small>Общо поръчки</small>
+            </div>
+            <div class="stat">
+                <span>Продукти</span>
+                <h2 id="total-products">0</h2>
+                <small>В каталога</small>
+            </div>
+            <div class="stat">
+                <span>Клиенти</span>
+                <h2 id="total-customers">0</h2>
+                <small>Регистрирани</small>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h3>Продажби</h3>
+            <canvas id="salesChart"></canvas>
+        </div>
+    </section>
+
+    <section id="products" class="page">
+        <div class="panel">
+            <div class="section-header">
+                <h3>Управление на продукти</h3>
+                <button onclick="showProductForm()">+ Добави продукт</button>
+            </div>
+
+            <div id="product-form" class="form hidden">
+                <input id="product-name" placeholder="Име на продукта">
+                <input id="product-price" type="number" placeholder="Цена в лв." min="0" step="0.01">
+                <input id="product-stock" type="number" placeholder="Количество" min="0">
+                <button onclick="addProduct()">Запази</button>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Продукт</th>
+                            <th>Цена</th>
+                            <th>Наличност</th>
+                            <th>Действия</th>
+                        </tr>
+                    </thead>
+                    <tbody id="products-list"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="orders" class="page">
+        <div class="panel">
+            <h3>Всички поръчки</h3>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>№</th>
+                            <th>Клиент</th>
+                            <th>Сума</th>
+                            <th>Статус</th>
+                        </tr>
+                    </thead>
+                    <tbody id="orders-list"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="customers" class="page">
+        <div class="panel">
+            <h3>Клиенти</h3>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Име</th>
+                            <th>Телефон</th>
+                        </tr>
+                    </thead>
+                    <tbody id="customers-list"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="finance" class="page">
+        <div class="panel">
+            <h3>Финансова справка</h3>
+            <h2 id="finance-total">0.00 лв.</h2>
+            <p>Общ оборот от въведените поръчки.</p>
+        </div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
